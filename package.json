@@ -1,0 +1,20 @@
+{
+  "name": "the-bride-points-bot",
+  "version": "1.0.0",
+  "description": "نظام إدارة نقاط الأفراد والفرق ",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "points",
+    "teams"
+  ],
+  "author": "Fixaa Arab",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}
